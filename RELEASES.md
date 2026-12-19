@@ -4,3 +4,4 @@
 |---|---|---|---|---|---|
 | 1.0.0 | check-order_id | #1 | check-run_id | 2026-01-05T08:00:00+00:00 | halden |
 | 1.0.0 | check-order_id | #2 | check-run_id | 2026-01-05T08:00:00+00:00 | halden |
+| 1.1.0 | check-order_id-change | #3 | check-run_id | 2026-01-05T08:00:00+00:00 | halden |
